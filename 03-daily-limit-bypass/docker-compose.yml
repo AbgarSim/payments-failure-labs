@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: demo
+      POSTGRES_USER: demo
+      POSTGRES_PASSWORD: demo
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  # two instances of the same service, like behind a load balancer
+  app-1:
+    build: ./app
+    ports:
+      - "8081:8080"
+    depends_on:
+      - postgres
+
+  app-2:
+    build: ./app
+    ports:
+      - "8082:8080"
+    depends_on:
+      - postgres
