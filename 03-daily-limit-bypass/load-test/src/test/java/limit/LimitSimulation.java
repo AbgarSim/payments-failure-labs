@@ -37,7 +37,7 @@ import io.gatling.javaapi.core.Simulation;
 public class LimitSimulation extends Simulation {
 
     // the two instances of the service, Gatling's users take turns between them
-    static final List<String> BASE_URLS = List.of("http://localhost:8081", "http://localhost:8082");
+    static final List<String> BASE_URLS = List.of("http://localhost:8083", "http://localhost:8084");
     static final List<String> MODES = List.of(System.getProperty("modes",
             "naive,synchronized,forupdate,repeatable,accountlock,counter,serializable").split(","));
 
