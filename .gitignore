@@ -1,0 +1,61 @@
+# Build output
+target/
+out/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven
+dependency-reduced-pom.xml
+pom.xml.versionsBackup
+pom.xml.releaseBackup
+release.properties
+.mvn/timing.properties
+
+# Logs and JVM crash files
+*.log
+hs_err_pid*
+replay_pid*
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse and Spring Tools
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# macOS, Windows, Linux
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+
+# Editor swap and backup files
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+docker-compose.override.yml
